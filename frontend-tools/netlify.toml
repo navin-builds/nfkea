@@ -1,0 +1,3 @@
+[build]
+  # Publish the repository root (where your index.html lives)
+  publish = "."
